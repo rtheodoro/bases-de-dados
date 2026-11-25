@@ -17,6 +17,7 @@ Aqui eu reuno alguns sites que são fontes para encontrar dados de diversas áre
 - [Google datasets](https://datasetsearch.research.google.com/) - Busca apenas datasets
 - [Gov.br](https://www.gov.br/governodigital/pt-br/dados-abertos/portal-brasileiro-de-dados-abertos)
 - [Kaggle](https://www.kaggle.com/) - tem que saber filtrar quais são boas e confiáveis
+- [Open Data Brasil](https://beta.opendatabrasil.org/)
 - [Pythonic - Bases de dados abertas](https://pythonic.cafe/#bases-dados-abertas)
 - [UCSD – Datasets](https://cseweb.ucsd.edu/~jmcauley/datasets.html)  
 - [UN SDG Data Commons](https://unstats.un.org/UNSDWebsite/undatacommons/sdgs/)  
