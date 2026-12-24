@@ -93,11 +93,11 @@ Aqui eu reuno alguns sites que são fontes para encontrar dados de diversas áre
 - [NYTimes Developer APIs](https://developer.nytimes.com/apis)  
 - [Unsplash Developers](https://unsplash.com/developers)
 - [Riot Games API](https://developer.riotgames.com/apis)  
-- [Spotify for Developers](https://developer.spotify.com/)  
+- [Spotify for Developers](https://developer.spotify.com/)
+- [Setor Elétrico Brasileiro](https://github.com/diegonerii/Dados-Abertos-Setor-Eletrico-Brasileiro)  
 
 ### Receita Federal
 - [CNPJ (cadastro nacional)](https://dados.gov.br/dados/conjuntos-dados/cadastro-nacional-da-pessoa-juridica---cnpj) 
-- [qsacnpj](https://github.com/georgevbsantiago/qsacnpj)  
 
 ### Saúde
 - [DataSUS – TABNET](https://datasus.saude.gov.br/informacoes-de-saude-tabnet/)  
