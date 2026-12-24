@@ -59,6 +59,7 @@ Aqui eu reuno alguns sites que são fontes para encontrar dados de diversas áre
 - [Inde - Catálogo de Metadados Geoespaciais](https://inde.gov.br/#)
 - [INPE – Data](https://data.inpe.br/)  
 - [IBGE – Malhas territoriais](https://www.ibge.gov.br/geociencias/organizacao-do-territorio/estrutura-territorial/15774-malhas.html?=&t=downloads)
+- [Habitação no Brasil](https://habitacaoemfoco.com.br/)
 - [MAPEs](https://mape.org.br/dados/)
 - [Google Earth Engine](https://earthengine.google.com/)
 - [GHDx (IHME)](https://ghdx.healthdata.org/)  
@@ -76,9 +77,6 @@ Aqui eu reuno alguns sites que são fontes para encontrar dados de diversas áre
 - [MJ – Ocorrências criminais (SINESP)](https://www.gov.br/mj/pt-br/acesso-a-informacao/dados-abertos/ocorrencias-criminais-sinesp)  
 - [SIDRA – Tabela 6450](https://sidra.ibge.gov.br/tabela/6450)  
 
-### Journals
-- [SCImago Journal & Country Rank](https://www.scimagojr.com/)  
-
 ### Jurídico
 - [CNJ – DataJud](https://www.cnj.jus.br/sistemas/datajud/)
 - [Kaggle – TSE analytics](https://www.kaggle.com/datasets/teocalvo/tse-analytics)
@@ -92,7 +90,8 @@ Aqui eu reuno alguns sites que são fontes para encontrar dados de diversas áre
 - [Disney API](https://disneyapi.dev/)
 - [NYTimes Developer APIs](https://developer.nytimes.com/apis)  
 - [Unsplash Developers](https://unsplash.com/developers)
-- [Riot Games API](https://developer.riotgames.com/apis)  
+- [Riot Games API](https://developer.riotgames.com/apis)
+- [SCImago Journal & Country Rank](https://www.scimagojr.com/)  
 - [Spotify for Developers](https://developer.spotify.com/)
 - [Setor Elétrico Brasileiro](https://github.com/diegonerii/Dados-Abertos-Setor-Eletrico-Brasileiro)  
 
