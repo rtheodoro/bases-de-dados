@@ -94,7 +94,8 @@ Aqui eu reúno sites que são fontes de dados de diversas áreas.
 - [bacenR](https://github.com/rtheodoro/bacenR) – Informações de instituições financeiras: balanços, endereços, IF.data e normativos
 - [brverse](https://github.com/ipeaGIT/brverse) – Diversas bases brasileiras em R. Muito interessante, veja!
 - [datazoom.amazonia](https://datazoom.com.br/amazonia/pt/codigos-e-dados/) – Dados da Amazônia em R (Data Zoom Amazônia)
-- [senatebR](https://github.com/vsntos/senatebR)
+- [senatebR](https://github.com/vsntos/senatebR) - Informações do Senado
+- [Juscraper](https://jtrecenti.github.io/juscraper/) - Coleta decisões e processos dos tribunais brasileiros
 
 ### Tutoriais e referências
 - [Pythonic – Bases de dados abertas](https://pythonic.cafe/#bases-dados-abertas)
