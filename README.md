@@ -39,6 +39,7 @@ Aqui eu reúno sites que são fontes de dados de diversas áreas.
 - [DataSebrae](https://datasebrae.com.br/)
 - [FEBRABAN](https://portal.febraban.org.br/paginas/21/pt-br/#)
 - [FIRJAN – IFDM](https://firjan.com.br/ifdm/downloads/)
+- [Observatório de Taxas](https://observatoriodetaxas.tec.br) – Indicadores e preços de fontes oficiais (Banco Central e ANP): séries do SGS, juros de crédito por banco e preços semanais de combustíveis, com dados em JSON público
 - [Prefeitura de SP – Transações Imobiliárias](https://www.prefeitura.sp.gov.br/cidade/secretarias/fazenda/acesso_a_informacao/index.php?p=31501)
 
 ### Trabalho e educação
