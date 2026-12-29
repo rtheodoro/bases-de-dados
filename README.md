@@ -60,6 +60,7 @@ Aqui eu reúno sites que são fontes de dados de diversas áreas.
 - [Câmara dos Deputados – Dados Abertos](https://dadosabertos.camara.leg.br/swagger/api.html)
 - [CNJ – DataJud](https://www.cnj.jus.br/sistemas/datajud/)
 - [De olho em você – Gastos da Câmara](https://deolhoemvoce.com.br/)
+- [Fontes de dados para Políticas Públicas](https://repositorio.fgv.br/items/7a64b050-b7b3-460f-86da-704bfd53a824)
 - [Kaggle – TSE analytics](https://www.kaggle.com/datasets/teocalvo/tse-analytics)
 - [Leis Federais e Estaduais](https://github.com/ctresb/leis)
 - [MJ – Ocorrências criminais (SINESP)](https://www.gov.br/mj/pt-br/acesso-a-informacao/dados-abertos/ocorrencias-criminais-sinesp)
